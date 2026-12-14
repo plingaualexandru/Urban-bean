@@ -17,7 +17,6 @@ function filtreaza() {
       if (arata) vizibile++;
     });
 
-    // ascunde și titlul categoriei dacă nu are produse
     categorie.classList.toggle("d-none", vizibile === 0);
     gasite += vizibile;
   });
