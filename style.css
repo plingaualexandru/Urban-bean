@@ -10,7 +10,8 @@ body {
 
 .hero {
   padding: 120px 0;
-  background: linear-gradient(135deg, #3b2417, #8a5a3b);
+  background: linear-gradient(135deg, rgba(59, 36, 23, 0.8), rgba(138, 90, 59, 0.6)),
+    url("img/restaurant.jpg") center / cover no-repeat;
   color: #fff8ee;
 }
 
@@ -34,4 +35,9 @@ body {
   color: #9a5b23;
   font-weight: 700;
   font-size: 1.2rem;
+}
+
+.produs-img {
+  height: 220px;
+  object-fit: cover;
 }
